@@ -1,0 +1,22 @@
+{
+  "name": "inayat-restaurant-website",
+  "version": "1.0.0",
+  "description": "A website for Inayat restaurant showcasing the menu, ambiance, and reservation options.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build step can be added here'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "restaurant",
+    "website",
+    "Inayat"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
